@@ -85,7 +85,7 @@ Every handler shows up in the engine's profiler as `GameFixes::<fix>::<function>
 
 ## Building
 
-Requires `S2SDK` (or `HL2SDKCS2`) and `MMSOURCE_DEV` in the environment (alliedmodders/s2sdk `cs2` branch, metamod-source; the game protobufs are generated from s2sdk's own `.proto` files).
+Set `S2SDK` (or `HL2SDKCS2`) to the Source2Mod/s2sdk `cs2` checkout and `MMSOURCE_DEV` to the AlliedModders/metamod-source `2.0.0.1493` checkout. Clone MetaMod recursively to include KHook. The build generates the game protobufs from the SDK's `.proto` files.
 
 CMake, for local development (CLion):
 
@@ -105,7 +105,7 @@ python ../configure.py --enable-optimize --sdks cs2 --mms_path=$MMSOURCE_DEV --s
 ambuild
 ```
 
-The package lands in `build/package/cs2/`; add `configs/addons/game_fixes/game_fixes.ini` next to it.
+The package lands in `build/package/cs2/` and includes `addons/game_fixes/game_fixes.ini`.
 
 ## Requirements
 
